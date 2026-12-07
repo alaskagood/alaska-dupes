@@ -1,5 +1,7 @@
 # Alaska Dupes
 
+[![Tests](https://github.com/alaskagood/alaska-dupes/actions/workflows/tests.yml/badge.svg)](https://github.com/alaskagood/alaska-dupes/actions/workflows/tests.yml)
+
 **Find byte-identical files. Review a clear offline report. Keep control of every deletion.**
 
 Python 3.11+ · zero runtime dependencies · Windows / Linux / macOS · early release
@@ -13,6 +15,8 @@ python dupes.py examples --html audit.html --json audit.json
 ```
 
 Open `audit.html` in your browser. The included fixtures produce one duplicate group. For your own files:
+
+A generated sample is included as [demo.html](demo.html), with the corresponding [JSON evidence](demo.json). Download the HTML and open it locally.
 
 ```sh
 python dupes.py "path/to/documents" --html documents.html --json documents.json
