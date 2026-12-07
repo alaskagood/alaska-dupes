@@ -1,0 +1,16 @@
+{
+  "files_scanned": 3,
+  "groups": [
+    {
+      "sha256": "b4a8012c2a4803c3cd8b28f25f84e1c641a20a537fee498d77cdab0648417aa9",
+      "size": 54,
+      "files": [
+        "invoice-copy.txt",
+        "invoice.txt"
+      ],
+      "redundant_bytes": 54
+    }
+  ],
+  "redundant_bytes": 54,
+  "errors": []
+}
